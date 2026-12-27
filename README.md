@@ -2,7 +2,7 @@
 
 [Русский](README.ru.md) · MIT · Node.js 22+ · No package install
 
-Create a small Telegram support agent in a local browser. Test greetings and FAQ replies, save a portable configuration and run it on your machine. Optional [API429](https://api429.com/en) integration handles questions that need a model.
+Create a small Telegram support agent in a local browser. Test greetings and FAQ replies, save a portable configuration and run it on your machine. Optional [API429](https://api429.com/en?utm_source=github&utm_medium=referral&utm_campaign=telegram-agent-builder&utm_content=en) integration handles questions that need a model.
 
 ![Visual editor and offline Telegram conversation preview](preview.png)
 
@@ -54,4 +54,4 @@ The runner allows **20 AI attempts per process**, including failures. Restarting
 
 Use a single instance per bot. The runner records the next Telegram update number in `.offset-<bot-id>.json` before attempting a reply. Preserve this file across restarts. A failed send or crash can lose that reply. Five consecutive polling failures stop the process. Check credentials, permissions and webhook conflicts. Test changes offline before restarting.
 
-For a Python code starter with voice input, see [telegram-bot-api429-starter](https://github.com/api429/telegram-bot-api429-starter). See also the [API429 Telegram guide](https://api429.com/en/integrations/telegram-bot).
+For a Python code starter with voice input, see [telegram-bot-api429-starter](https://github.com/api429/telegram-bot-api429-starter). See also the [API429 Telegram guide](https://api429.com/en/integrations/telegram-bot?utm_source=github&utm_medium=referral&utm_campaign=telegram-agent-builder&utm_content=en).

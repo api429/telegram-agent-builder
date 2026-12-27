@@ -2,7 +2,7 @@
 
 [English](README.md) · MIT · Node.js 22+ · Без установки пакетов
 
-Соберите помощника для магазина, студии или команды. Проверьте его ответы в браузере, сохраните настройки в файл и запустите бота на своём компьютере. Для вопросов со свободной формулировкой можно подключить [API429](https://api429.com).
+Соберите помощника для магазина, студии или команды. Проверьте его ответы в браузере, сохраните настройки в файл и запустите бота на своём компьютере. Для вопросов со свободной формулировкой можно подключить [API429](https://api429.com?utm_source=github&utm_medium=referral&utm_campaign=telegram-agent-builder&utm_content=ru).
 
 ![Редактор и локальный предпросмотр](preview.png)
 
@@ -56,4 +56,4 @@ node --env-file=.env runner.js agent.json --live --ai
 
 Запускайте один процесс на бота. Файл `.offset-<bot-id>.json` хранит номер следующего обновления Telegram. Сохраняйте его между запусками. Номер записывается до обработки запроса, поэтому при сбое конкретный ответ может потеряться. После пяти ошибок опроса подряд процесс остановится. Проверьте доступы, вебхук и права на запись.
 
-Для разработки на Python с голосовым вводом есть [отдельный стартер](https://github.com/api429/telegram-bot-api429-starter). Также доступна [инструкция API429 для Telegram](https://api429.com/integrations/telegram-bot).
+Для разработки на Python с голосовым вводом есть [отдельный стартер](https://github.com/api429/telegram-bot-api429-starter). Также доступна [инструкция API429 для Telegram](https://api429.com/integrations/telegram-bot?utm_source=github&utm_medium=referral&utm_campaign=telegram-agent-builder&utm_content=ru).
