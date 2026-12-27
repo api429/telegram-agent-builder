@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"
+  />
+  <title>Telegram Agent Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="agent.js"></script>
+  <script defer src="ui.js"></script>
+  <header>
+    <div class="container bar">
+      <strong><span class="logo">✳</span> Agent Studio</strong>
+      <div>
+        <button id="lang"></button
+        ><button id="download" class="primary" data-label="download"></button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="workspace">
+      <p class="kicker">TELEGRAM / API429</p>
+      <h1 data-label="title"></h1>
+      <p data-label="sub"></p>
+      <nav id="templates"></nav>
+      <div class="tools">
+        <button id="load" data-label="load"></button
+        ><input
+          type="file"
+          hidden
+          accept=".json,application/json"
+          id="file"
+        /><a href="#preview" data-label="preview"></a>
+      </div>
+      <div class="block">
+        <h2 data-label="profile"></h2>
+        <div id="profile"></div>
+      </div>
+      <div class="block">
+        <h2 data-label="knowledge"></h2>
+        <div id="knowledge"></div>
+        <button id="add" data-label="add"></button>
+      </div>
+      <div class="block">
+        <h2 data-label="settings"></h2>
+        <div id="settings"></div>
+        <p data-label="limits"></p>
+      </div>
+    </section>
+    <aside id="preview">
+      <div class="stage">
+        <div class="row">
+          <h2 data-label="preview"></h2>
+          <small data-label="status"></small>
+        </div>
+        <div class="chat">
+          <div class="identity">
+            <div class="face"><i></i><i></i></div>
+            <strong id="bot"></strong
+            ><button type="button" id="reset" data-label="reset"></button>
+          </div>
+          <div id="dialog" aria-live="polite"></div>
+          <div id="quick"></div>
+          <form id="ask">
+            <input id="question" maxlength="1000" required /><button>↑</button>
+          </form>
+        </div>
+        <p data-label="note"></p>
+        <div class="launch">
+          <h3 data-label="run"></h3>
+          <p data-label="how"></p>
+          <code>node runner.js agent.json</code>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <div id="alert" role="status"></div>
+</html>
